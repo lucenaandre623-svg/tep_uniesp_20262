@@ -21,8 +21,7 @@ MATRICULA = "____2026211510497______________________"  # preencha com sua matrí
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
-"""
+o laço for e usado quando sabemos quantas vezes repetir uma açao. já owhile e usado quando a repetiçao depende de uma condiçao.
 
 
 # ---------------------------------------------------------------------------
@@ -48,9 +47,7 @@ Escreva sua resposta aqui, substituindo este texto.
 # do código.
 # ---------------------------------------------------------------------------
 
-def contar_palavras(texto):
-    # Escreva sua solução aqui, substituindo a linha abaixo.
-    pass
+( 'olá': 2, ' mundo': 1, 'python':) 1
 
 
 # ---------------------------------------------------------------------------
